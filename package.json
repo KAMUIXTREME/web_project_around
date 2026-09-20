@@ -1,0 +1,15 @@
+{
+  "name": "web-project-around",
+  "version": "2.0.0",
+  "description": "Around the U.S. — refactorizado a POO con TypeScript",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  },
+  "dependencies": {
+    "jsdom": "^30.1.0"
+  }
+}
