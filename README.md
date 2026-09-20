@@ -1,4 +1,4 @@
-# Around the U.S.
+# Around the U.S. (SPRINT 8 - CODIGO LIMPIO POO Y DE CONFIANZA CON TYPESCRIPT)
 
 Página web que muestra el perfil de un explorador y una galería de lugares
 turísticos de Estados Unidos, donde el usuario puede editar su perfil,
